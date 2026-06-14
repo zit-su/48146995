@@ -1,0 +1,6 @@
+{
+  "name": "Locality Connect",
+  "description": "A locals-only social media app connecting neighbors for activity partner matching, local business discovery, and private housing society discussions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

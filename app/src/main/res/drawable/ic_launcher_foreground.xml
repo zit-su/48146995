@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Map marker drop shadow -->
+    <path
+        android:fillColor="#33000000"
+        android:pathData="M57,21 C43,21 32,32 32,46 C32,65 57,91 57,91 C57,91 82,65 82,46 C82,32 71,21 57,21 Z" />
+        
+    <!-- White Map Locator Pin -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,18 C40,18 29,29 29,43 C29,62 54,88 54,88 C54,88 79,62 79,43 C79,29 68,18 54,18 Z" />
+        
+    <!-- Terracotta Red Home nested inside the pin -->
+    <path
+        android:fillColor="#C8703F"
+        android:pathData="M54,30 L40,43 L45,43 L45,58 L51,58 L51,50 L57,50 L57,58 L63,58 L63,43 L68,43 Z" />
+</vector>
